@@ -1,0 +1,18 @@
+paper Tanpa FS                 selesai, 30 detik
+paper CFS                      selesai, 51 detik
+paper InfoGain                 selesai, 71 detik
+paper GainRatio                selesai, 90 detik
+paper Relief                   selesai, 114 detik
+paper SymmetricalUncertainty   selesai, 134 detik
+paper Forward                  selesai, 144 detik
+paper Backward                 selesai, 153 detik
+paper SVM                      selesai, 172 detik
+paper NB                       selesai, 185 detik
+paper LogisticRegression       selesai, 203 detik
+paper NN                       selesai, 224 detik
+paper KNN                      selesai, 238 detik
+paper DecisionTree             selesai, 251 detik
+paper GA                       selesai, 267 detik
+paper PSO                      selesai, 279 detik
+paper ABC                      selesai, 291 detik
+exit=0

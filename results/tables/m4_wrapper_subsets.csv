@@ -1,0 +1,43 @@
+method,variant,encoding,utama,n_replikasi,n_paper,jaccard,sama_persis,fitur_replikasi,hilang_dari_paper,tambahan,merit,subsets_evaluated,detik
+Forward,"GreedyStepwise, inner fold 5",numeric,True,4,5,0.8,False,cp exang ca thal,oldpeak,,0.846,-1.0,1.2
+Backward,"GreedyStepwise backward, inner fold 5",numeric,True,10,4,0.273,False,age sex cp chol fbs thalach exang slope ca thal,oldpeak,age sex chol fbs thalach exang slope,0.845,-1.0,1.4
+NB,"BestFirst, inner fold 5",numeric,True,8,6,0.75,False,sex cp thalach exang oldpeak slope ca thal,,slope thal,0.859,97.0,0.5
+NB,"GreedyStepwise, inner fold 5",numeric,False,8,6,0.75,False,sex cp thalach exang oldpeak slope ca thal,,slope thal,0.859,-1.0,0.3
+DecisionTree,"BestFirst, inner fold 5",numeric,True,5,7,0.5,False,sex cp trestbps ca thal,fbs restecg oldpeak,trestbps,0.824,82.0,0.9
+DecisionTree,"GreedyStepwise, inner fold 5",numeric,False,2,7,0.125,False,trestbps thal,sex cp fbs restecg oldpeak ca,trestbps,0.769,-1.0,0.1
+KNN,"BestFirst, inner fold 5",numeric,True,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.823,84.0,1.0
+KNN,"GreedyStepwise, inner fold 5",numeric,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.823,-1.0,0.4
+NN,"BestFirst, inner fold 5",numeric,True,5,11,0.455,False,sex cp thalach ca thal,trestbps fbs restecg exang oldpeak slope,,0.835,108.0,112.3
+NN,"GreedyStepwise, inner fold 5",numeric,False,3,11,0.273,False,exang ca thal,sex cp trestbps fbs restecg thalach oldpeak slope,,0.83,-1.0,28.6
+SVM,"BestFirst, inner fold 5",numeric,True,7,9,0.6,False,age sex cp chol exang ca thal,fbs oldpeak slope,thal,0.84,95.0,4.7
+SVM,"GreedyStepwise, inner fold 5",numeric,False,1,9,0.0,False,thal,age sex cp chol fbs exang oldpeak slope ca,thal,0.764,-1.0,0.8
+LogisticRegression,"BestFirst, inner fold 5",numeric,True,4,9,0.3,False,cp exang ca thal,age sex chol restecg oldpeak slope,exang,0.846,85.0,2.8
+LogisticRegression,"GreedyStepwise, inner fold 5",numeric,False,4,9,0.3,False,cp exang ca thal,age sex chol restecg oldpeak slope,exang,0.846,-1.0,0.8
+KNN,"BestFirst, inner fold 5, k = 5",numeric,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.839,83.0,1.5
+KNN,"BestFirst, inner fold 5, k = 7",numeric,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.836,80.0,1.4
+NB,"BestFirst, inner fold 10",numeric,False,9,6,0.667,False,sex cp restecg thalach exang oldpeak slope ca thal,,restecg slope thal,0.859,110.0,0.7
+DecisionTree,"BestFirst, inner fold 10",numeric,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.843,80.0,1.4
+KNN,"BestFirst, inner fold 10",numeric,False,3,7,0.25,False,exang ca thal,sex cp fbs restecg oldpeak,exang,0.828,82.0,1.3
+NN,"BestFirst, inner fold 10",numeric,False,6,11,0.417,False,age cp restecg exang ca thal,sex trestbps fbs thalach oldpeak slope,age,0.835,102.0,243.2
+SVM,"BestFirst, inner fold 10",numeric,False,10,9,0.583,False,age sex cp trestbps fbs restecg exang oldpeak ca thal,chol slope,trestbps restecg thal,0.847,109.0,12.0
+LogisticRegression,"BestFirst, inner fold 10",numeric,False,4,9,0.3,False,cp exang ca thal,age sex chol restecg oldpeak slope,exang,0.848,86.0,2.9
+Forward,"GreedyStepwise, inner fold 10",numeric,False,4,5,0.8,False,cp exang ca thal,oldpeak,,0.848,-1.0,0.9
+Backward,"GreedyStepwise backward, inner fold 10",numeric,False,11,4,0.364,False,age sex cp trestbps chol fbs thalach exang oldpeak ca thal,,age sex trestbps chol fbs thalach exang,0.847,-1.0,2.2
+Forward,"GreedyStepwise, inner fold 5",nominal,False,7,5,0.5,False,sex cp chol thalach oldpeak ca thal,exang,sex chol thalach,0.855,-1.0,1.4
+Backward,"GreedyStepwise backward, inner fold 5",nominal,False,11,4,0.364,False,age sex cp trestbps fbs thalach exang oldpeak slope ca thal,,age sex trestbps fbs thalach exang slope,0.855,-1.0,1.7
+NB,"BestFirst, inner fold 5",nominal,False,7,6,0.444,False,sex chol restecg thalach exang ca thal,cp oldpeak,chol restecg thal,0.842,100.0,0.3
+NB,"GreedyStepwise, inner fold 5",nominal,False,6,6,0.5,False,sex fbs thalach exang ca thal,cp oldpeak,fbs thal,0.839,-1.0,0.1
+DecisionTree,"BestFirst, inner fold 5",nominal,False,6,7,0.3,False,age sex trestbps exang ca thal,cp fbs restecg oldpeak,age trestbps exang,0.822,92.0,0.6
+DecisionTree,"GreedyStepwise, inner fold 5",nominal,False,1,7,0.143,False,thal,sex cp fbs restecg oldpeak ca,,0.764,-1.0,0.0
+KNN,"BestFirst, inner fold 5",nominal,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.823,82.0,0.8
+KNN,"GreedyStepwise, inner fold 5",nominal,False,3,7,0.429,False,cp ca thal,sex fbs restecg oldpeak,,0.823,-1.0,0.3
+NN,"BestFirst, inner fold 5",nominal,False,5,11,0.455,False,sex cp slope ca thal,trestbps fbs restecg thalach exang oldpeak,,0.835,91.0,254.0
+NN,"GreedyStepwise, inner fold 5",nominal,False,5,11,0.455,False,sex cp slope ca thal,trestbps fbs restecg thalach exang oldpeak,,0.835,-1.0,120.7
+SVM,"BestFirst, inner fold 5",nominal,False,1,9,0.0,False,thal,age sex cp chol fbs exang oldpeak slope ca,thal,0.764,69.0,2.6
+SVM,"GreedyStepwise, inner fold 5",nominal,False,1,9,0.0,False,thal,age sex cp chol fbs exang oldpeak slope ca,thal,0.764,-1.0,0.9
+LogisticRegression,"BestFirst, inner fold 5",nominal,False,7,9,0.6,False,sex cp chol thalach oldpeak ca thal,age restecg slope,thalach,0.855,93.0,2.3
+LogisticRegression,"GreedyStepwise, inner fold 5",nominal,False,7,9,0.6,False,sex cp chol thalach oldpeak ca thal,age restecg slope,thalach,0.855,-1.0,1.3
+KNN,"BestFirst, inner fold 5, k = 5",nominal,False,7,7,0.273,False,cp trestbps chol thalach slope ca thal,sex fbs restecg oldpeak,trestbps chol thalach slope,0.834,90.0,1.2
+KNN,"BestFirst, inner fold 5, k = 7",nominal,False,12,7,0.462,False,age sex cp trestbps chol fbs thalach exang oldpeak slope ca thal,restecg,age trestbps chol thalach exang slope,0.841,98.0,1.8
+Forward,stepwise logistic AIC forward,numeric,False,11,5,0.455,False,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,,sex trestbps fbs restecg thalach slope,,,1.2
+Backward,stepwise logistic AIC backward,numeric,False,10,4,0.273,False,sex cp trestbps chol fbs thalach exang slope ca thal,oldpeak,sex trestbps chol fbs thalach exang slope,,,0.1

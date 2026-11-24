@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,7,CFS,NaiveBayes,85.07462686567165,2,7,cp restecg exang oldpeak slope ca thal

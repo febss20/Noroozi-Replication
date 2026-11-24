@@ -1,0 +1,15 @@
+jalur,classifier,baseline_mean,metode_naik,metode_turun,selisih_terbaik,metode_terbaik,selisih_terburuk,metode_terburuk
+paper,BayesNet,82.76,4,4,0.77,NN,-7.81,ABC
+paper,NaiveBayes,83.33,3,9,2.05,NN,-8.82,ABC
+paper,MLP,78.59,14,2,3.54,KNN,-6.06,ABC
+paper,SVM,83.3,8,8,0.64,CFS,-8.32,ABC
+paper,LogitBoost,82.15,7,3,2.02,Forward,-7.98,ABC
+paper,J48,77.74,14,1,4.48,Backward,-5.79,ABC
+paper,RandomForest,82.96,0,15,-0.03,GainRatio,-9.46,ABC
+replikasi,BayesNet,82.76,11,1,2.09,KNN,-1.31,ABC
+replikasi,NaiveBayes,83.33,4,8,1.82,NB,-3.43,KNN
+replikasi,MLP,78.59,15,0,4.55,SVM,0.0,Relief
+replikasi,SVM,83.3,12,3,1.58,ABC,-3.13,KNN
+replikasi,LogitBoost,82.15,11,1,2.29,KNN,-0.84,Backward
+replikasi,J48,77.74,15,0,6.7,KNN,0.0,Relief
+replikasi,RandomForest,82.96,0,15,0.0,Relief,-5.82,DecisionTree

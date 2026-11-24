@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,6,InfoGain,LogitBoost,86.51685393258427,3,9,age sex cp thalach exang oldpeak slope ca thal

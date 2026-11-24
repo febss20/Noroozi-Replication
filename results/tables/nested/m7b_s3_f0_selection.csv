@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,0,Relief,NaiveBayes,85.3932584269663,1,12,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal

@@ -1,0 +1,35 @@
+{
+  "retrieved_utc": "2026-11-05T01:55:48+00:00",
+  "sources": {
+    "uci_file": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data",
+    "uci_zip": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip::processed.cleveland.data",
+    "mirror": "https://raw.githubusercontent.com/lanpa/tensorboardX/master/examples/processed.cleveland.data"
+  },
+  "sha256": {
+    "uci_file": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+    "uci_zip": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+    "mirror": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8"
+  },
+  "sources_identical": true,
+  "bytes": 18461,
+  "integrity": {
+    "rows_raw": 303,
+    "columns": 14,
+    "rows_with_missing": 6,
+    "missing_by_column": {
+      "ca": 4,
+      "thal": 2
+    },
+    "rows_clean": 297,
+    "healthy": 160,
+    "sick": 137,
+    "num_distribution": {
+      "0": 160,
+      "1": 54,
+      "2": 35,
+      "3": 35,
+      "4": 13
+    }
+  },
+  "m1_passed": true
+}

@@ -1,0 +1,9 @@
+metrik,classifier,paper,sumber_paper,replikasi_sakit_seed1,selisih_sakit,replikasi_weighted_seed1,selisih_weighted,rentang_sakit_seed1_10,rentang_weighted_seed1_10
+accuracy,SVM,83.165,"teks hal. 9 (Tabel 6: 83,2)",82.828,-0.337,82.828,-0.337,82.8 sampai 84.2,82.8 sampai 84.2
+specificity,SVM,89.4,teks hal. 9 dan Tabel 6,86.25,-3.15,82.254,-7.146,86.2 sampai 88.8,82.3 sampai 83.5
+precision,SVM,86.0,teks hal. 9 dan Tabel 6,83.077,-2.923,82.839,-3.161,83.1 sampai 85.6,82.8 sampai 84.2
+accuracy,BayesNet,81.3,"teks hal. 9 (Discussion 83,0, Tabel 6 83,2)",82.828,1.528,82.828,1.528,82.2 sampai 83.5,82.2 sampai 83.5
+f_measure,BayesNet,81.3,teks hal. 9 dan Tabel 6,80.899,-0.401,82.787,1.487,80.0 sampai 81.6,82.1 sampai 83.5
+roc_area,BayesNet,90.3,teks hal. 9 dan Tabel 6,90.826,0.526,90.826,0.526,90.1 sampai 90.8,90.1 sampai 90.8
+prc_area,BayesNet,90.0,teks hal. 9 dan Tabel 6,90.014,0.014,90.711,0.711,89.0 sampai 90.2,90.1 sampai 90.9
+sensitivity,MLP,81.0,teks hal. 9 dan Tabel 6,77.372,-3.628,80.135,-0.865,73.0 sampai 78.8,75.4 sampai 80.1

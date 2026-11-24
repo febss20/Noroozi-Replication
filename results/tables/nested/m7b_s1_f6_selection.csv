@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,6,Tanpa FS,SVM,84.64419475655431,3,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal

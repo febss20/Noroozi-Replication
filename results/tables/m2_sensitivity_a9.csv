@@ -1,0 +1,9 @@
+,accuracy,accuracy,precision,precision,sensitivity,sensitivity,specificity,specificity,f_measure,f_measure,roc_area,roc_area,prc_area,prc_area
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+varian,,,,,,,,,,,,,,
+RandomForest -I 10,80.909,1.402,83.419,2.232,73.212,1.917,87.5,1.954,77.963,1.578,88.085,0.947,86.004,1.569
+RandomForest -I 100 (default),82.963,1.19,83.815,1.567,78.175,1.396,87.062,1.383,80.892,1.317,90.029,0.356,89.06,0.511
+RandomForest -I 500,82.929,1.029,83.276,1.304,78.832,1.192,86.438,1.143,80.99,1.134,90.088,0.354,89.327,0.431
+SVM -N 0 normalisasi (default),83.3,0.426,83.991,0.861,78.832,0.487,87.125,0.844,81.326,0.411,82.979,0.401,75.975,0.65
+SVM -N 1 standardisasi,82.896,0.631,83.469,0.805,78.467,1.154,86.688,0.782,80.886,0.758,82.577,0.65,75.429,0.801
+SVM -N 2 tanpa normalisasi,83.03,0.765,83.569,0.939,78.686,1.021,86.75,0.823,81.052,0.866,82.718,0.773,75.594,0.995

@@ -1,0 +1,23 @@
+method,variant,encoding,n_replikasi,n_paper,jaccard,sama_persis,fitur_replikasi,hilang_dari_paper,tambahan
+CFS,BestFirst,numeric,7,10,0.7,False,cp restecg thalach exang oldpeak ca thal,age sex slope,
+CFS,GreedyStepwise,numeric,7,10,0.7,False,cp restecg thalach exang oldpeak ca thal,age sex slope,
+InfoGain,threshold 0,numeric,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+InfoGain,top-10,numeric,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+GainRatio,threshold 0,numeric,10,11,0.909,False,age sex cp restecg thalach exang oldpeak slope ca thal,fbs,
+GainRatio,top-11,numeric,11,11,0.833,False,age sex cp trestbps restecg thalach exang oldpeak slope ca thal,fbs,trestbps
+Relief,threshold 0,numeric,13,12,0.923,False,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal,,chol
+Relief,top-12,numeric,12,12,1.0,True,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,,
+SymmetricalUncertainty,threshold 0,numeric,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+SymmetricalUncertainty,top-10,numeric,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+CFS,EKSPLORATIF CorrelationAttributeEval top-10,numeric,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+CFS,BestFirst,nominal,7,10,0.7,False,cp restecg thalach exang oldpeak ca thal,age sex slope,
+CFS,GreedyStepwise,nominal,7,10,0.7,False,cp restecg thalach exang oldpeak ca thal,age sex slope,
+InfoGain,threshold 0,nominal,11,10,0.909,False,age sex cp fbs restecg thalach exang oldpeak slope ca thal,,fbs
+InfoGain,top-10,nominal,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+GainRatio,threshold 0,nominal,11,11,1.0,True,age sex cp fbs restecg thalach exang oldpeak slope ca thal,,
+GainRatio,top-11,nominal,11,11,1.0,True,age sex cp fbs restecg thalach exang oldpeak slope ca thal,,
+Relief,threshold 0,nominal,12,12,1.0,True,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,,
+Relief,top-12,nominal,12,12,1.0,True,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,,
+SymmetricalUncertainty,threshold 0,nominal,11,10,0.909,False,age sex cp fbs restecg thalach exang oldpeak slope ca thal,,fbs
+SymmetricalUncertainty,top-10,nominal,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,
+CFS,EKSPLORATIF CorrelationAttributeEval top-10,nominal,10,10,1.0,True,age sex cp restecg thalach exang oldpeak slope ca thal,,

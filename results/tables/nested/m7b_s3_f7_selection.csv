@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,7,DecisionTree,LogitBoost,84.32835820895522,1,5,cp fbs thalach ca thal

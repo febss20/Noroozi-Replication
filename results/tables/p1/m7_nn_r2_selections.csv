@@ -1,0 +1,11 @@
+repeat,fold,method,n_features,features
+2,0,NN,6,age cp restecg exang ca thal
+2,1,NN,7,age cp chol restecg exang ca thal
+2,2,NN,4,sex cp ca thal
+2,3,NN,7,sex cp restecg thalach oldpeak ca thal
+2,4,NN,3,exang ca thal
+2,5,NN,4,cp thalach exang thal
+2,6,NN,6,sex cp thalach exang oldpeak ca
+2,7,NN,6,sex cp restecg oldpeak ca thal
+2,8,NN,5,sex cp exang ca thal
+2,9,NN,5,sex restecg exang ca thal

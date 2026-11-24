@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,4,CFS,SVM,83.52059925093633,2,6,cp thalach exang oldpeak ca thal

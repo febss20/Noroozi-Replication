@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+2,9,PSO,BayesNet,85.07462686567165,1,8,sex cp restecg thalach exang slope ca thal

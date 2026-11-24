@@ -1,0 +1,6 @@
+metric,value,n_features,features,accuracy,precision
+accuracy,85.52188552188552,7,cp trestbps restecg thalach exang ca thal,85.52188552188552,87.90322580645162
+accuracy,85.52188552188552,8,age cp trestbps restecg thalach exang ca thal,85.52188552188552,87.3015873015873
+accuracy,85.52188552188552,8,cp trestbps chol restecg thalach exang ca thal,85.52188552188552,87.3015873015873
+accuracy,85.52188552188552,9,sex cp trestbps fbs restecg exang oldpeak ca thal,85.52188552188552,86.15384615384616
+precision,89.0909090909091,9,age sex cp trestbps restecg thalach exang oldpeak ca,82.82828282828282,89.0909090909091

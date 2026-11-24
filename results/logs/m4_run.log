@@ -1,0 +1,43 @@
+Forward              GreedyStepwise, inner fold 5     numeric  n= 4 J=0.800 1.2s
+Backward             GreedyStepwise backward, inner fold 5 numeric  n=10 J=0.273 1.4s
+NB                   BestFirst, inner fold 5          numeric  n= 8 J=0.750 0.5s
+NB                   GreedyStepwise, inner fold 5     numeric  n= 8 J=0.750 0.3s
+DecisionTree         BestFirst, inner fold 5          numeric  n= 5 J=0.500 0.9s
+DecisionTree         GreedyStepwise, inner fold 5     numeric  n= 2 J=0.125 0.1s
+KNN                  BestFirst, inner fold 5          numeric  n= 3 J=0.429 1.0s
+KNN                  GreedyStepwise, inner fold 5     numeric  n= 3 J=0.429 0.4s
+NN                   BestFirst, inner fold 5          numeric  n= 5 J=0.455 112.3s
+NN                   GreedyStepwise, inner fold 5     numeric  n= 3 J=0.273 28.6s
+SVM                  BestFirst, inner fold 5          numeric  n= 7 J=0.600 4.7s
+SVM                  GreedyStepwise, inner fold 5     numeric  n= 1 J=0.000 0.8s
+LogisticRegression   BestFirst, inner fold 5          numeric  n= 4 J=0.300 2.8s
+LogisticRegression   GreedyStepwise, inner fold 5     numeric  n= 4 J=0.300 0.8s
+KNN                  BestFirst, inner fold 5, k = 5   numeric  n= 3 J=0.429 1.5s
+KNN                  BestFirst, inner fold 5, k = 7   numeric  n= 3 J=0.429 1.4s
+NB                   BestFirst, inner fold 10         numeric  n= 9 J=0.667 0.7s
+DecisionTree         BestFirst, inner fold 10         numeric  n= 3 J=0.429 1.4s
+KNN                  BestFirst, inner fold 10         numeric  n= 3 J=0.250 1.3s
+NN                   BestFirst, inner fold 10         numeric  n= 6 J=0.417 243.2s
+SVM                  BestFirst, inner fold 10         numeric  n=10 J=0.583 12.0s
+LogisticRegression   BestFirst, inner fold 10         numeric  n= 4 J=0.300 2.9s
+Forward              GreedyStepwise, inner fold 10    numeric  n= 4 J=0.800 0.9s
+Backward             GreedyStepwise backward, inner fold 10 numeric  n=11 J=0.364 2.2s
+Forward              GreedyStepwise, inner fold 5     nominal  n= 7 J=0.500 1.4s
+Backward             GreedyStepwise backward, inner fold 5 nominal  n=11 J=0.364 1.7s
+NB                   BestFirst, inner fold 5          nominal  n= 7 J=0.444 0.3s
+NB                   GreedyStepwise, inner fold 5     nominal  n= 6 J=0.500 0.1s
+DecisionTree         BestFirst, inner fold 5          nominal  n= 6 J=0.300 0.6s
+DecisionTree         GreedyStepwise, inner fold 5     nominal  n= 1 J=0.143 0.0s
+KNN                  BestFirst, inner fold 5          nominal  n= 3 J=0.429 0.8s
+KNN                  GreedyStepwise, inner fold 5     nominal  n= 3 J=0.429 0.3s
+NN                   BestFirst, inner fold 5          nominal  n= 5 J=0.455 254.0s
+NN                   GreedyStepwise, inner fold 5     nominal  n= 5 J=0.455 120.7s
+SVM                  BestFirst, inner fold 5          nominal  n= 1 J=0.000 2.6s
+SVM                  GreedyStepwise, inner fold 5     nominal  n= 1 J=0.000 0.9s
+LogisticRegression   BestFirst, inner fold 5          nominal  n= 7 J=0.600 2.3s
+LogisticRegression   GreedyStepwise, inner fold 5     nominal  n= 7 J=0.600 1.3s
+KNN                  BestFirst, inner fold 5, k = 5   nominal  n= 7 J=0.273 1.2s
+KNN                  BestFirst, inner fold 5, k = 7   nominal  n=12 J=0.462 1.8s
+Forward              stepwise logistic AIC forward    numeric  n=11 J=0.455 1.2s
+Backward             stepwise logistic AIC backward   numeric  n=10 J=0.273 0.1s
+exit=0

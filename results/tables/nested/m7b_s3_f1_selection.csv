@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,1,KNN,BayesNet,85.3932584269663,1,5,cp restecg exang ca thal

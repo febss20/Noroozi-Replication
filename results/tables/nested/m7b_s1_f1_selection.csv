@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,1,CFS,NaiveBayes,84.26966292134831,1,6,cp thalach exang oldpeak ca thal

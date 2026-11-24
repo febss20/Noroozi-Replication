@@ -1,0 +1,18 @@
+group,method,n_features,accuracy,precision,rank_accuracy,features
+filter,CFS,10,82.82828282828282,83.07692307692308,734,age sex cp restecg thalach exang oldpeak slope ca thal
+filter,InfoGain,10,82.82828282828282,83.07692307692308,734,age sex cp restecg thalach exang oldpeak slope ca thal
+filter,GainRatio,11,83.83838383838383,85.03937007874016,197,age sex cp fbs restecg thalach exang oldpeak slope ca thal
+filter,Relief,12,82.82828282828282,83.59375,734,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+filter,SymmetricalUncertainty,10,82.82828282828282,83.07692307692308,734,age sex cp restecg thalach exang oldpeak slope ca thal
+wrapper,Forward,5,83.83838383838383,84.49612403100775,197,cp exang oldpeak ca thal
+wrapper,Backward,4,81.14478114478115,81.3953488372093,1948,cp oldpeak ca thal
+wrapper,SVM,9,81.48148148148148,83.06451612903226,1723,age sex cp chol fbs exang oldpeak slope ca
+wrapper,NB,6,82.49158249158249,86.32478632478633,970,sex cp thalach exang oldpeak ca
+wrapper,LogisticRegression,9,82.49158249158249,81.95488721804512,970,age sex cp chol restecg oldpeak slope ca thal
+wrapper,NN,11,83.16498316498317,84.25196850393701,510,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+wrapper,KNN,7,83.5016835016835,83.33333333333334,339,sex cp fbs restecg oldpeak ca thal
+wrapper,DecisionTree,7,83.5016835016835,83.33333333333334,339,sex cp fbs restecg oldpeak ca thal
+evolutionary,GA,9,82.82828282828282,83.07692307692308,734,age sex cp trestbps chol thalach slope ca thal
+evolutionary,PSO,7,83.83838383838383,85.03937007874016,197,cp restecg thalach exang oldpeak ca thal
+evolutionary,ABC,7,75.75757575757575,78.26086956521739,6406,age chol fbs restecg thalach slope ca
+baseline,semua 13 fitur,13,82.82828282828282,83.07692307692308,734,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal

@@ -1,0 +1,18 @@
+replikasi Tanpa FS                 selesai, 28 detik
+replikasi CFS                      selesai, 42 detik
+replikasi InfoGain                 selesai, 60 detik
+replikasi GainRatio                selesai, 77 detik
+replikasi Relief                   selesai, 100 detik
+replikasi SymmetricalUncertainty   selesai, 118 detik
+replikasi Forward                  selesai, 127 detik
+replikasi Backward                 selesai, 145 detik
+replikasi NB                       selesai, 162 detik
+replikasi DecisionTree             selesai, 172 detik
+replikasi KNN                      selesai, 180 detik
+replikasi NN                       selesai, 191 detik
+replikasi SVM                      selesai, 204 detik
+replikasi LogisticRegression       selesai, 214 detik
+replikasi GA                       selesai, 230 detik
+replikasi PSO                      selesai, 244 detik
+replikasi ABC                      selesai, 258 detik
+exit=0

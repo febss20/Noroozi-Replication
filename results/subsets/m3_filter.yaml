@@ -1,0 +1,56 @@
+# Subset konfigurasi utama M3: encoding numerik, CFS BestFirst, ranker threshold 0
+CFS:
+- cp
+- restecg
+- thalach
+- exang
+- oldpeak
+- ca
+- thal
+InfoGain:
+- age
+- sex
+- cp
+- restecg
+- thalach
+- exang
+- oldpeak
+- slope
+- ca
+- thal
+GainRatio:
+- age
+- sex
+- cp
+- restecg
+- thalach
+- exang
+- oldpeak
+- slope
+- ca
+- thal
+Relief:
+- age
+- sex
+- cp
+- trestbps
+- chol
+- fbs
+- restecg
+- thalach
+- exang
+- oldpeak
+- slope
+- ca
+- thal
+SymmetricalUncertainty:
+- age
+- sex
+- cp
+- restecg
+- thalach
+- exang
+- oldpeak
+- slope
+- ca
+- thal

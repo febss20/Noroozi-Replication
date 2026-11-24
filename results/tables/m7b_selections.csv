@@ -1,0 +1,31 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,0,Tanpa FS,LogitBoost,84.26966292134831,1,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+1,1,CFS,NaiveBayes,84.26966292134831,1,6,cp thalach exang oldpeak ca thal
+1,2,CFS,BayesNet,83.52059925093633,4,6,cp thalach exang oldpeak ca thal
+1,3,Tanpa FS,SVM,83.14606741573034,3,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+1,4,CFS,SVM,83.52059925093633,2,6,cp thalach exang oldpeak ca thal
+1,5,Tanpa FS,RandomForest,85.76779026217228,1,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+1,6,Tanpa FS,SVM,84.64419475655431,3,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+1,7,CFS,NaiveBayes,85.07462686567165,2,7,cp restecg exang oldpeak slope ca thal
+1,8,Tanpa FS,SVM,86.19402985074628,2,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+1,9,InfoGain,NaiveBayes,85.07462686567165,3,9,age sex cp thalach exang oldpeak slope ca thal
+2,0,Tanpa FS,NaiveBayes,83.89513108614233,6,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+2,1,CFS,SVM,83.52059925093633,1,6,cp thalach exang oldpeak ca thal
+2,2,CFS,NaiveBayes,84.26966292134831,1,6,cp restecg thalach oldpeak ca thal
+2,3,InfoGain,NaiveBayes,85.76779026217228,3,10,age sex cp restecg thalach exang oldpeak slope ca thal
+2,4,Backward,SVM,86.51685393258427,1,11,age sex cp trestbps fbs restecg thalach exang oldpeak ca thal
+2,5,Backward,LogitBoost,84.64419475655431,1,11,age cp trestbps chol fbs thalach exang oldpeak slope ca thal
+2,6,InfoGain,SVM,83.14606741573034,4,10,age sex cp restecg thalach exang oldpeak slope ca thal
+2,7,Backward,BayesNet,85.07462686567165,1,10,age sex cp trestbps chol fbs thalach slope ca thal
+2,8,InfoGain,NaiveBayes,85.07462686567165,3,9,age sex cp thalach exang oldpeak slope ca thal
+2,9,PSO,BayesNet,85.07462686567165,1,8,sex cp restecg thalach exang slope ca thal
+3,0,Relief,NaiveBayes,85.3932584269663,1,12,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+3,1,KNN,BayesNet,85.3932584269663,1,5,cp restecg exang ca thal
+3,2,Tanpa FS,SVM,85.0187265917603,5,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+3,3,NB,NaiveBayes,84.64419475655431,2,10,sex cp trestbps chol restecg thalach exang oldpeak ca thal
+3,4,NB,NaiveBayes,84.64419475655431,1,9,sex cp trestbps restecg thalach exang oldpeak ca thal
+3,5,InfoGain,NaiveBayes,83.89513108614233,3,10,age sex cp restecg thalach exang oldpeak slope ca thal
+3,6,InfoGain,LogitBoost,86.51685393258427,3,9,age sex cp thalach exang oldpeak slope ca thal
+3,7,DecisionTree,LogitBoost,84.32835820895522,1,5,cp fbs thalach ca thal
+3,8,PSO,SVM,85.07462686567165,1,8,sex cp trestbps fbs thalach exang ca thal
+3,9,InfoGain,LogitBoost,83.2089552238806,5,9,age sex cp thalach exang oldpeak slope ca thal

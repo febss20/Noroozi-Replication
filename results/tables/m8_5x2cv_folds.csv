@@ -1,0 +1,151 @@
+metrik,classifier,metode_fs,versi,ulangan,fold,n_fitur,fitur,nilai_fs,nilai_tanpa_fs,selisih
+accuracy,SVM,CFS,subset_paper,1,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.22147651006712,80.53691275167785,2.684563758389274
+accuracy,SVM,CFS,fs_dalam_fold,1,0,5,cp thalach oldpeak ca thal,81.20805369127517,80.53691275167785,0.671140939597322
+accuracy,SVM,InfoGain,subset_paper,1,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.22147651006712,80.53691275167785,2.684563758389274
+accuracy,SVM,InfoGain,fs_dalam_fold,1,0,9,age sex cp thalach exang oldpeak slope ca thal,83.22147651006712,80.53691275167785,2.684563758389274
+sensitivity,MLP,GA,subset_paper,1,0,9,age sex cp trestbps chol thalach slope ca thal,89.85507246376811,75.36231884057972,14.492753623188392
+sensitivity,MLP,GA,fs_dalam_fold,1,0,9,sex cp chol fbs thalach exang slope ca thal,82.6086956521739,75.36231884057972,7.246376811594189
+specificity,SVM,NB,subset_paper,1,0,6,sex cp thalach exang oldpeak ca,90.0,81.25,8.75
+specificity,SVM,NB,fs_dalam_fold,1,0,6,cp fbs thalach exang ca thal,86.25,81.25,5.0
+precision,SVM,CFS,subset_paper,1,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,84.375,78.57142857142857,5.803571428571431
+precision,SVM,CFS,fs_dalam_fold,1,0,5,cp thalach oldpeak ca thal,80.59701492537313,78.57142857142857,2.0255863539445613
+f_measure,SVM,CFS,subset_paper,1,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,81.203007518797,79.13669064748201,2.0663168713149815
+f_measure,SVM,CFS,fs_dalam_fold,1,0,5,cp thalach oldpeak ca thal,79.41176470588236,79.13669064748201,0.2750740584003495
+roc_area,BayesNet,LogisticRegression,subset_paper,1,0,9,age sex cp chol restecg oldpeak slope ca thal,88.69565217391305,88.68659420289855,0.009057971014499344
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,1,0,9,cp chol fbs thalach exang oldpeak slope ca thal,89.57427536231884,88.68659420289855,0.8876811594202962
+prc_area,BayesNet,NN,subset_paper,1,0,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,88.53105782789274,87.58904089613051,0.9420169317622253
+accuracy,SVM,CFS,subset_paper,1,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.13513513513513,85.8108108108108,-0.6756756756756772
+accuracy,SVM,CFS,fs_dalam_fold,1,1,5,cp exang oldpeak ca thal,85.13513513513513,85.8108108108108,-0.6756756756756772
+accuracy,SVM,InfoGain,subset_paper,1,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.13513513513513,85.8108108108108,-0.6756756756756772
+accuracy,SVM,InfoGain,fs_dalam_fold,1,1,8,sex cp thalach exang oldpeak slope ca thal,85.13513513513513,85.8108108108108,-0.6756756756756772
+sensitivity,MLP,GA,subset_paper,1,1,9,age sex cp trestbps chol thalach slope ca thal,80.88235294117648,76.47058823529412,4.411764705882362
+sensitivity,MLP,GA,fs_dalam_fold,1,1,7,age fbs thalach exang oldpeak ca thal,76.47058823529412,76.47058823529412,0.0
+specificity,SVM,NB,subset_paper,1,1,6,sex cp thalach exang oldpeak ca,87.5,90.0,-2.5
+specificity,SVM,NB,fs_dalam_fold,1,1,9,sex cp trestbps restecg exang oldpeak slope ca thal,88.75,90.0,-1.25
+precision,SVM,CFS,subset_paper,1,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,87.09677419354838,87.3015873015873,-0.20481310803891972
+precision,SVM,CFS,fs_dalam_fold,1,1,5,cp exang oldpeak ca thal,84.84848484848484,87.3015873015873,-2.45310245310246
+f_measure,SVM,CFS,subset_paper,1,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.07692307692308,83.96946564885496,-0.8925425719318838
+f_measure,SVM,CFS,fs_dalam_fold,1,1,5,cp exang oldpeak ca thal,83.58208955223881,83.96946564885496,-0.38737609661615124
+roc_area,BayesNet,LogisticRegression,subset_paper,1,1,9,age sex cp chol restecg oldpeak slope ca thal,91.18566176470588,89.94485294117646,1.2408088235294201
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,1,1,7,age sex cp restecg exang ca thal,89.2279411764706,89.94485294117646,-0.7169117647058698
+prc_area,BayesNet,NN,subset_paper,1,1,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,90.86781398903008,90.86781398903008,0.0
+accuracy,SVM,CFS,subset_paper,2,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,82.5503355704698,85.23489932885906,-2.6845637583892596
+accuracy,SVM,CFS,fs_dalam_fold,2,0,6,thalach exang oldpeak slope ca thal,81.87919463087249,85.23489932885906,-3.3557046979865675
+accuracy,SVM,InfoGain,subset_paper,2,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,82.5503355704698,85.23489932885906,-2.6845637583892596
+accuracy,SVM,InfoGain,fs_dalam_fold,2,0,8,sex cp thalach exang oldpeak slope ca thal,83.22147651006712,85.23489932885906,-2.0134228187919376
+sensitivity,MLP,GA,subset_paper,2,0,9,age sex cp trestbps chol thalach slope ca thal,75.36231884057972,76.81159420289855,-1.4492753623188293
+sensitivity,MLP,GA,fs_dalam_fold,2,0,7,age cp thalach exang slope ca thal,69.56521739130434,76.81159420289855,-7.246376811594203
+specificity,SVM,NB,subset_paper,2,0,6,sex cp thalach exang oldpeak ca,82.5,93.75,-11.25
+specificity,SVM,NB,fs_dalam_fold,2,0,7,sex cp restecg thalach exang ca thal,90.0,93.75,-3.75
+precision,SVM,CFS,subset_paper,2,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,86.4406779661017,91.22807017543859,-4.787392209336886
+precision,SVM,CFS,fs_dalam_fold,2,0,6,thalach exang oldpeak slope ca thal,86.20689655172413,91.22807017543859,-5.021173623714461
+f_measure,SVM,CFS,subset_paper,2,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,79.6875,82.53968253968253,-2.8521825396825307
+f_measure,SVM,CFS,fs_dalam_fold,2,0,6,thalach exang oldpeak slope ca thal,78.74015748031496,82.53968253968253,-3.799525059367568
+roc_area,BayesNet,LogisticRegression,subset_paper,2,0,9,age sex cp chol restecg oldpeak slope ca thal,89.59239130434783,89.66485507246377,-0.07246376811593791
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,2,0,6,age cp exang slope ca thal,90.7427536231884,89.66485507246377,1.0778985507246404
+prc_area,BayesNet,NN,subset_paper,2,0,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,89.9440018839623,89.9440018839623,0.0
+accuracy,SVM,CFS,subset_paper,2,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.10810810810811,82.43243243243244,0.6756756756756772
+accuracy,SVM,CFS,fs_dalam_fold,2,1,5,cp thalach oldpeak ca thal,80.4054054054054,82.43243243243244,-2.0270270270270316
+accuracy,SVM,InfoGain,subset_paper,2,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.10810810810811,82.43243243243244,0.6756756756756772
+accuracy,SVM,InfoGain,fs_dalam_fold,2,1,9,age sex cp thalach exang oldpeak slope ca thal,83.10810810810811,82.43243243243244,0.6756756756756772
+sensitivity,MLP,GA,subset_paper,2,1,9,age sex cp trestbps chol thalach slope ca thal,85.29411764705883,85.29411764705883,0.0
+sensitivity,MLP,GA,fs_dalam_fold,2,1,8,age sex cp trestbps restecg exang oldpeak ca,79.41176470588235,85.29411764705883,-5.882352941176478
+specificity,SVM,NB,subset_paper,2,1,6,sex cp thalach exang oldpeak ca,82.5,83.75,-1.25
+specificity,SVM,NB,fs_dalam_fold,2,1,10,sex cp trestbps fbs restecg thalach exang oldpeak ca thal,85.0,83.75,1.25
+precision,SVM,CFS,subset_paper,2,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,81.15942028985508,80.88235294117648,0.2770673486785995
+precision,SVM,CFS,fs_dalam_fold,2,1,5,cp thalach oldpeak ca thal,76.71232876712328,80.88235294117648,-4.1700241740531965
+f_measure,SVM,CFS,subset_paper,2,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,81.75182481751825,80.88235294117648,0.8694718763417768
+f_measure,SVM,CFS,fs_dalam_fold,2,1,5,cp thalach oldpeak ca thal,79.43262411347519,80.88235294117648,-1.4497288277012927
+roc_area,BayesNet,LogisticRegression,subset_paper,2,1,9,age sex cp chol restecg oldpeak slope ca thal,89.65992647058823,89.72426470588235,-0.06433823529411598
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,2,1,6,age cp thalach exang ca thal,88.17095588235294,89.72426470588235,-1.553308823529406
+prc_area,BayesNet,NN,subset_paper,2,1,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,88.62389196809485,88.42206554692028,0.20182642117457306
+accuracy,SVM,CFS,subset_paper,3,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,79.86577181208054,79.86577181208054,0.0
+accuracy,SVM,CFS,fs_dalam_fold,3,0,5,cp thalach oldpeak ca thal,79.86577181208054,79.86577181208054,0.0
+accuracy,SVM,InfoGain,subset_paper,3,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,79.86577181208054,79.86577181208054,0.0
+accuracy,SVM,InfoGain,fs_dalam_fold,3,0,9,age sex cp thalach exang oldpeak slope ca thal,81.87919463087249,79.86577181208054,2.013422818791952
+sensitivity,MLP,GA,subset_paper,3,0,9,age sex cp trestbps chol thalach slope ca thal,84.05797101449275,79.71014492753623,4.347826086956516
+sensitivity,MLP,GA,fs_dalam_fold,3,0,7,age sex cp trestbps thalach ca thal,75.36231884057972,79.71014492753623,-4.347826086956516
+specificity,SVM,NB,subset_paper,3,0,6,sex cp thalach exang oldpeak ca,83.75,78.75,5.0
+specificity,SVM,NB,fs_dalam_fold,3,0,10,sex cp trestbps restecg thalach exang oldpeak slope ca thal,78.75,78.75,0.0
+precision,SVM,CFS,subset_paper,3,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,76.71232876712328,76.71232876712328,0.0
+precision,SVM,CFS,fs_dalam_fold,3,0,5,cp thalach oldpeak ca thal,77.46478873239437,76.71232876712328,0.7524599652710862
+f_measure,SVM,CFS,subset_paper,3,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,78.87323943661971,78.87323943661971,0.0
+f_measure,SVM,CFS,fs_dalam_fold,3,0,5,cp thalach oldpeak ca thal,78.57142857142857,78.87323943661971,-0.3018108651911433
+roc_area,BayesNet,LogisticRegression,subset_paper,3,0,9,age sex cp chol restecg oldpeak slope ca thal,89.43840579710145,89.6376811594203,-0.19927536231884346
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,3,0,6,sex cp thalach oldpeak ca thal,88.87681159420289,89.6376811594203,-0.7608695652174049
+prc_area,BayesNet,NN,subset_paper,3,0,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,88.62121813855076,88.77027054922287,-0.1490524106721125
+accuracy,SVM,CFS,subset_paper,3,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,86.48648648648648,83.78378378378379,2.7027027027026946
+accuracy,SVM,CFS,fs_dalam_fold,3,1,7,cp thalach exang oldpeak slope ca thal,87.83783783783784,83.78378378378379,4.054054054054049
+accuracy,SVM,InfoGain,subset_paper,3,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,86.48648648648648,83.78378378378379,2.7027027027026946
+accuracy,SVM,InfoGain,fs_dalam_fold,3,1,8,sex cp thalach exang oldpeak slope ca thal,86.48648648648648,83.78378378378379,2.7027027027026946
+sensitivity,MLP,GA,subset_paper,3,1,9,age sex cp trestbps chol thalach slope ca thal,67.64705882352942,66.17647058823529,1.4705882352941302
+sensitivity,MLP,GA,fs_dalam_fold,3,1,8,cp chol restecg exang oldpeak slope ca thal,67.64705882352942,66.17647058823529,1.4705882352941302
+specificity,SVM,NB,subset_paper,3,1,6,sex cp thalach exang oldpeak ca,93.75,91.25,2.5
+specificity,SVM,NB,fs_dalam_fold,3,1,10,sex cp trestbps fbs restecg thalach exang oldpeak ca thal,93.75,91.25,2.5
+precision,SVM,CFS,subset_paper,3,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,92.85714285714286,87.93103448275862,4.926108374384242
+precision,SVM,CFS,fs_dalam_fold,3,1,7,cp thalach exang oldpeak slope ca thal,94.64285714285714,87.93103448275862,6.71182266009852
+f_measure,SVM,CFS,subset_paper,3,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.87096774193549,80.95238095238095,2.9185867895545385
+f_measure,SVM,CFS,fs_dalam_fold,3,1,7,cp thalach exang oldpeak slope ca thal,85.48387096774192,80.95238095238095,4.531490015360973
+roc_area,BayesNet,LogisticRegression,subset_paper,3,1,9,age sex cp chol restecg oldpeak slope ca thal,90.96507352941177,89.77022058823529,1.1948529411764781
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,3,1,11,sex cp trestbps chol fbs restecg thalach exang oldpeak slope thal,87.61029411764706,89.77022058823529,-2.159926470588232
+prc_area,BayesNet,NN,subset_paper,3,1,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,91.11407319772044,91.11407319772044,0.0
+accuracy,SVM,CFS,subset_paper,4,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.22147651006712,83.22147651006712,0.0
+accuracy,SVM,CFS,fs_dalam_fold,4,0,5,cp exang oldpeak ca thal,80.53691275167785,83.22147651006712,-2.684563758389274
+accuracy,SVM,InfoGain,subset_paper,4,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.22147651006712,83.22147651006712,0.0
+accuracy,SVM,InfoGain,fs_dalam_fold,4,0,9,age sex cp thalach exang oldpeak slope ca thal,82.5503355704698,83.22147651006712,-0.671140939597322
+sensitivity,MLP,GA,subset_paper,4,0,9,age sex cp trestbps chol thalach slope ca thal,81.15942028985508,84.05797101449275,-2.8985507246376727
+sensitivity,MLP,GA,fs_dalam_fold,4,0,12,age sex cp trestbps chol fbs restecg thalach oldpeak slope ca thal,91.30434782608695,84.05797101449275,7.246376811594203
+specificity,SVM,NB,subset_paper,4,0,6,sex cp thalach exang oldpeak ca,92.5,82.5,10.0
+specificity,SVM,NB,fs_dalam_fold,4,0,5,sex cp thalach ca thal,80.0,82.5,-2.5
+precision,SVM,CFS,subset_paper,4,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,81.42857142857143,80.55555555555556,0.8730158730158735
+precision,SVM,CFS,fs_dalam_fold,4,0,5,cp exang oldpeak ca thal,78.57142857142857,80.55555555555556,-1.9841269841269877
+f_measure,SVM,CFS,subset_paper,4,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,82.01438848920863,82.26950354609929,-0.2551150568906593
+f_measure,SVM,CFS,fs_dalam_fold,4,0,5,cp exang oldpeak ca thal,79.13669064748201,82.26950354609929,-3.1328128986172743
+roc_area,BayesNet,LogisticRegression,subset_paper,4,0,9,age sex cp chol restecg oldpeak slope ca thal,92.43659420289855,92.78079710144928,-0.3442028985507335
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,4,0,5,age sex chol thalach thal,82.59963768115942,92.78079710144928,-10.181159420289859
+prc_area,BayesNet,NN,subset_paper,4,0,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,91.94054133578842,91.94054133578842,0.0
+accuracy,SVM,CFS,subset_paper,4,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,80.4054054054054,80.4054054054054,0.0
+accuracy,SVM,CFS,fs_dalam_fold,4,1,6,cp thalach exang oldpeak ca thal,79.72972972972973,80.4054054054054,-0.6756756756756772
+accuracy,SVM,InfoGain,subset_paper,4,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,80.4054054054054,80.4054054054054,0.0
+accuracy,SVM,InfoGain,fs_dalam_fold,4,1,9,age sex cp thalach exang oldpeak slope ca thal,80.4054054054054,80.4054054054054,0.0
+sensitivity,MLP,GA,subset_paper,4,1,9,age sex cp trestbps chol thalach slope ca thal,82.35294117647058,73.52941176470588,8.823529411764696
+sensitivity,MLP,GA,fs_dalam_fold,4,1,9,age cp fbs restecg thalach exang oldpeak ca thal,69.11764705882352,73.52941176470588,-4.411764705882362
+specificity,SVM,NB,subset_paper,4,1,6,sex cp thalach exang oldpeak ca,85.0,87.5,-2.5
+specificity,SVM,NB,fs_dalam_fold,4,1,8,sex cp restecg thalach exang oldpeak ca thal,88.75,87.5,1.25
+precision,SVM,CFS,subset_paper,4,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.05084745762711,83.05084745762711,0.0
+precision,SVM,CFS,fs_dalam_fold,4,1,6,cp thalach exang oldpeak ca thal,81.66666666666667,83.05084745762711,-1.3841807909604427
+f_measure,SVM,CFS,subset_paper,4,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,77.16535433070865,77.16535433070865,0.0
+f_measure,SVM,CFS,fs_dalam_fold,4,1,6,cp thalach exang oldpeak ca thal,76.56250000000001,77.16535433070865,-0.602854330708638
+roc_area,BayesNet,LogisticRegression,subset_paper,4,1,9,age sex cp chol restecg oldpeak slope ca thal,87.99632352941177,86.33272058823529,1.6636029411764781
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,4,1,7,sex cp thalach exang oldpeak ca thal,85.73529411764706,86.33272058823529,-0.597426470588232
+prc_area,BayesNet,NN,subset_paper,4,1,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,86.96128259880952,87.00717233515158,-0.04588973634206184
+accuracy,SVM,CFS,subset_paper,5,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.23489932885906,83.22147651006712,2.0134228187919376
+accuracy,SVM,CFS,fs_dalam_fold,5,0,5,cp exang oldpeak ca thal,83.22147651006712,83.22147651006712,0.0
+accuracy,SVM,InfoGain,subset_paper,5,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.23489932885906,83.22147651006712,2.0134228187919376
+accuracy,SVM,InfoGain,fs_dalam_fold,5,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.23489932885906,83.22147651006712,2.0134228187919376
+sensitivity,MLP,GA,subset_paper,5,0,9,age sex cp trestbps chol thalach slope ca thal,78.26086956521739,71.01449275362319,7.246376811594203
+sensitivity,MLP,GA,fs_dalam_fold,5,0,7,age cp thalach exang slope ca thal,82.6086956521739,71.01449275362319,11.59420289855072
+specificity,SVM,NB,subset_paper,5,0,6,sex cp thalach exang oldpeak ca,87.5,88.75,-1.25
+specificity,SVM,NB,fs_dalam_fold,5,0,10,sex cp trestbps restecg thalach exang oldpeak slope ca thal,91.25,88.75,2.5
+precision,SVM,CFS,subset_paper,5,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,88.52459016393442,85.48387096774194,3.0407191961924838
+precision,SVM,CFS,fs_dalam_fold,5,0,5,cp exang oldpeak ca thal,84.375,85.48387096774194,-1.108870967741936
+f_measure,SVM,CFS,subset_paper,5,0,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.07692307692308,80.91603053435115,2.160892542571929
+f_measure,SVM,CFS,fs_dalam_fold,5,0,5,cp exang oldpeak ca thal,81.203007518797,80.91603053435115,0.2869769844458432
+roc_area,BayesNet,LogisticRegression,subset_paper,5,0,9,age sex cp chol restecg oldpeak slope ca thal,90.57065217391305,91.46739130434783,-0.8967391304347814
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,5,0,7,sex cp fbs thalach exang ca thal,91.33152173913044,91.46739130434783,-0.1358695652173907
+prc_area,BayesNet,NN,subset_paper,5,0,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,91.42476749264128,91.86655177587593,-0.4417842832346537
+accuracy,SVM,CFS,subset_paper,5,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.13513513513513,84.45945945945945,0.6756756756756772
+accuracy,SVM,CFS,fs_dalam_fold,5,1,5,cp thalach oldpeak ca thal,79.72972972972973,84.45945945945945,-4.729729729729726
+accuracy,SVM,InfoGain,subset_paper,5,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,85.13513513513513,84.45945945945945,0.6756756756756772
+accuracy,SVM,InfoGain,fs_dalam_fold,5,1,8,sex cp thalach exang oldpeak slope ca thal,82.43243243243244,84.45945945945945,-2.0270270270270174
+sensitivity,MLP,GA,subset_paper,5,1,9,age sex cp trestbps chol thalach slope ca thal,79.41176470588235,69.11764705882352,10.294117647058826
+sensitivity,MLP,GA,fs_dalam_fold,5,1,7,age cp thalach exang slope ca thal,79.41176470588235,69.11764705882352,10.294117647058826
+specificity,SVM,NB,subset_paper,5,1,6,sex cp thalach exang oldpeak ca,91.25,88.75,2.5
+specificity,SVM,NB,fs_dalam_fold,5,1,6,sex cp thalach exang ca thal,88.75,88.75,0.0
+precision,SVM,CFS,subset_paper,5,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,87.09677419354838,85.71428571428571,1.3824884792626762
+precision,SVM,CFS,fs_dalam_fold,5,1,5,cp thalach oldpeak ca thal,79.6875,85.71428571428571,-6.026785714285708
+f_measure,SVM,CFS,subset_paper,5,1,10,age sex cp restecg thalach exang oldpeak slope ca thal,83.07692307692308,82.44274809160305,0.6341749853200298
+f_measure,SVM,CFS,fs_dalam_fold,5,1,5,cp thalach oldpeak ca thal,77.27272727272727,82.44274809160305,-5.170020818875784
+roc_area,BayesNet,LogisticRegression,subset_paper,5,1,9,age sex cp chol restecg oldpeak slope ca thal,89.45772058823529,88.75919117647058,0.6985294117647101
+roc_area,BayesNet,LogisticRegression,fs_dalam_fold,5,1,6,age cp chol slope ca thal,89.21875,88.75919117647058,0.4595588235294201
+prc_area,BayesNet,NN,subset_paper,5,1,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal,88.12363024741741,88.12363024741741,0.0

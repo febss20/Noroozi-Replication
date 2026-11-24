@@ -1,0 +1,66 @@
+numeric seed 1 selesai
+numeric seed 2 selesai
+numeric seed 3 selesai
+numeric seed 4 selesai
+numeric seed 5 selesai
+numeric seed 6 selesai
+numeric seed 7 selesai
+numeric seed 8 selesai
+numeric seed 9 selesai
+numeric seed 10 selesai
+nominal seed 1 selesai
+nominal seed 2 selesai
+nominal seed 3 selesai
+nominal seed 4 selesai
+nominal seed 5 selesai
+nominal seed 6 selesai
+nominal seed 7 selesai
+nominal seed 8 selesai
+nominal seed 9 selesai
+nominal seed 10 selesai
+encoding protokol                    svm       method  acc_fs_mean  acc_fs_max  acc_tanpa_fs_mean  selisih_mean  seed_naik  seed_turun  seed_mencapai_85_5  wilcoxon_p  wilcoxon_p_holm
+ numeric       P0 Poly E1, C 1 (default) CFS/IG paper       83.939      85.185             83.300         0.640          8           0                   0       0.008            0.320
+ numeric       P0         Poly E1, C 0,1 CFS/IG paper       83.367      83.838             83.704        -0.337          2           7                   0       0.051            1.000
+ numeric       P0          Poly E1, C 10 CFS/IG paper       83.468      84.848             83.030         0.438          6           3                   0       0.176            1.000
+ numeric       P0           Poly E2, C 1 CFS/IG paper       82.323      83.165             80.943         1.380          9           1                   0       0.018            0.633
+ numeric       P0    RBF gamma 0,01, C 1 CFS/IG paper       82.626      83.165             82.424         0.202          5           2                   0       0.172            1.000
+ numeric       P0     RBF gamma 0,1, C 1 CFS/IG paper       83.434      83.838             83.333         0.101          4           3                   0       0.828            1.000
+ numeric       P0    RBF gamma 0,1, C 10 CFS/IG paper       84.108      84.848             82.963         1.145         10           0                   0       0.002            0.082
+ numeric       P1 Poly E1, C 1 (default)          CFS       83.434      84.512             83.300         0.135          6           2                   0       0.312            1.000
+ numeric       P1 Poly E1, C 1 (default)     InfoGain       83.737      84.848             83.300         0.438          6           2                   0       0.117            1.000
+ numeric       P1         Poly E1, C 0,1          CFS       83.199      84.512             83.704        -0.505          2           5                   0       0.094            1.000
+ numeric       P1         Poly E1, C 0,1     InfoGain       83.333      83.838             83.704        -0.370          1           5                   0       0.219            1.000
+ numeric       P1          Poly E1, C 10          CFS       83.266      83.838             83.030         0.236          5           5                   0       0.443            1.000
+ numeric       P1          Poly E1, C 10     InfoGain       83.401      84.512             83.030         0.370          6           2                   0       0.312            1.000
+ numeric       P1           Poly E2, C 1          CFS       82.222      84.512             80.943         1.279          8           2                   0       0.039            1.000
+ numeric       P1           Poly E2, C 1     InfoGain       81.953      83.165             80.943         1.010          8           2                   0       0.020            0.664
+ numeric       P1    RBF gamma 0,01, C 1          CFS       82.290      83.838             82.424        -0.135          3           5                   0       0.680            1.000
+ numeric       P1    RBF gamma 0,01, C 1     InfoGain       82.593      83.165             82.424         0.168          5           2                   0       0.328            1.000
+ numeric       P1     RBF gamma 0,1, C 1          CFS       83.401      84.512             83.333         0.067          4           4                   0       1.000            1.000
+ numeric       P1     RBF gamma 0,1, C 1     InfoGain       83.131      84.175             83.333        -0.202          2           6                   0       0.273            1.000
+ numeric       P1    RBF gamma 0,1, C 10          CFS       83.199      84.175             82.963         0.236          4           2                   0       0.688            1.000
+ numeric       P1    RBF gamma 0,1, C 10     InfoGain       83.401      84.512             82.963         0.438          6           2                   0       0.148            1.000
+ nominal       P0 Poly E1, C 1 (default) CFS/IG paper       84.074      85.185             83.603         0.471          8           1                   0       0.012            0.445
+ nominal       P0         Poly E1, C 0,1 CFS/IG paper       83.165      84.512             82.593         0.572          6           1                   0       0.062            1.000
+ nominal       P0          Poly E1, C 10 CFS/IG paper       84.007      85.185             83.266         0.741          8           0                   0       0.008            0.320
+ nominal       P0           Poly E2, C 1 CFS/IG paper       80.808      82.828             80.370         0.438          6           3                   0       0.207            1.000
+ nominal       P0    RBF gamma 0,01, C 1 CFS/IG paper       82.896      83.838             82.828         0.067          4           3                   0       1.000            1.000
+ nominal       P0     RBF gamma 0,1, C 1 CFS/IG paper       83.569      84.175             83.030         0.539          7           1                   0       0.016            0.578
+ nominal       P0    RBF gamma 0,1, C 10 CFS/IG paper       83.064      83.838             83.603        -0.539          1           7                   0       0.062            1.000
+ nominal       P1 Poly E1, C 1 (default)          CFS       83.468      84.512             83.603        -0.135          5           4                   0       0.910            1.000
+ nominal       P1 Poly E1, C 1 (default)     InfoGain       84.377      85.185             83.603         0.774          9           1                   0       0.008            0.320
+ nominal       P1         Poly E1, C 0,1          CFS       83.232      84.848             82.593         0.640          8           1                   0       0.117            1.000
+ nominal       P1         Poly E1, C 0,1     InfoGain       82.896      84.175             82.593         0.303          6           1                   0       0.062            1.000
+ nominal       P1          Poly E1, C 10          CFS       83.300      84.512             83.266         0.034          5           4                   0       0.844            1.000
+ nominal       P1          Poly E1, C 10     InfoGain       83.569      84.848             83.266         0.303          6           3                   0       0.297            1.000
+ nominal       P1           Poly E2, C 1          CFS       81.077      82.828             80.370         0.707          6           3                   0       0.148            1.000
+ nominal       P1           Poly E2, C 1     InfoGain       80.572      82.155             80.370         0.202          5           4                   0       0.414            1.000
+ nominal       P1    RBF gamma 0,01, C 1          CFS       81.987      83.838             82.828        -0.842          1           9                   0       0.021            0.709
+ nominal       P1    RBF gamma 0,01, C 1     InfoGain       82.862      84.175             82.828         0.034          3           2                   0       1.000            1.000
+ nominal       P1     RBF gamma 0,1, C 1          CFS       82.626      83.838             83.030        -0.404          3           5                   0       0.141            1.000
+ nominal       P1     RBF gamma 0,1, C 1     InfoGain       83.333      84.175             83.030         0.303          7           1                   0       0.039            1.000
+ nominal       P1    RBF gamma 0,1, C 10          CFS       82.088      83.838             83.603        -1.515          2           8                   0       0.018            0.633
+ nominal       P1    RBF gamma 0,1, C 10     InfoGain       83.165      84.175             83.603        -0.438          1           9                   0       0.072            1.000
+seed mencapai 85,5 (semua varian, P0 CFS/IG paper): 0 dari 140
+selisih maks: 1.38
+exit=0

@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+2,4,Backward,SVM,86.51685393258427,1,11,age sex cp trestbps fbs restecg thalach exang oldpeak ca thal

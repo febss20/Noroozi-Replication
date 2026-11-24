@@ -1,0 +1,7 @@
+estimasi,akurasi,sd_antar_seed
+"Paper (SVM + CFS, Tabel 6)",85.5,
+P0: maksimum dari 105 kombinasi,85.29741863075196,0.3887880600603569
+Loop dalam: akurasi kombinasi terpilih,84.68611996198781,0.13221456221389077
+P1: maksimum dari 105 kombinasi,84.62401795735128,0.7775761201207056
+Nested CV: akurasi jujur prosedur,81.36924803591471,1.0286365196309404
+P1: rata-rata semua kombinasi,80.84656084656085,0.6612507838048631

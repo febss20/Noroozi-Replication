@@ -1,0 +1,51 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v236-x86_64-with-glibc2.39",
+  "packages": {
+    "python-weka-wrapper3": "0.3.3",
+    "JPype1": "1.7.1",
+    "niapy": "2.7.1",
+    "mlxtend": "0.25.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0"
+  },
+  "niapy_algorithms": [
+    "GeneticAlgorithm",
+    "ParticleSwarmOptimization",
+    "ArtificialBeeColonyAlgorithm"
+  ],
+  "java": "Ubuntu 21.0.12.1",
+  "weka": "3.9.7",
+  "classes_created": {
+    "weka.classifiers.bayes.BayesNet": true,
+    "weka.classifiers.bayes.NaiveBayes": true,
+    "weka.classifiers.functions.MultilayerPerceptron": true,
+    "weka.classifiers.functions.SMO": true,
+    "weka.classifiers.meta.LogitBoost": true,
+    "weka.classifiers.trees.J48": true,
+    "weka.classifiers.trees.RandomForest": true,
+    "weka.classifiers.lazy.IBk": true,
+    "weka.classifiers.functions.Logistic": true,
+    "weka.classifiers.meta.AttributeSelectedClassifier": true,
+    "weka.attributeSelection.CfsSubsetEval": true,
+    "weka.attributeSelection.InfoGainAttributeEval": true,
+    "weka.attributeSelection.GainRatioAttributeEval": true,
+    "weka.attributeSelection.ReliefFAttributeEval": true,
+    "weka.attributeSelection.SymmetricalUncertAttributeEval": true,
+    "weka.attributeSelection.WrapperSubsetEval": true,
+    "weka.attributeSelection.Ranker": true,
+    "weka.attributeSelection.BestFirst": true,
+    "weka.attributeSelection.GreedyStepwise": true
+  },
+  "j48_iris_10fold": {
+    "instances": 150,
+    "percent_correct": 96.0
+  },
+  "m0_passed": true
+}

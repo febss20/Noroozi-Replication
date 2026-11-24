@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,8,PSO,SVM,85.07462686567165,1,8,sex cp trestbps fbs thalach exang ca thal

@@ -1,0 +1,3 @@
+protokol,statistic,p,n_seed,n_model,metode
+P0,126.39831158864156,1.0758105316171437e-19,10,16,ABC Backward CFS DecisionTree Forward GA GainRatio InfoGain KNN LogisticRegression NB PSO Relief SVM SymmetricalUncertainty Tanpa FS
+P1,94.33556332674466,1.5298037572145716e-13,10,16,ABC Backward CFS DecisionTree Forward GA GainRatio InfoGain KNN LogisticRegression NB PSO Relief SVM SymmetricalUncertainty Tanpa FS

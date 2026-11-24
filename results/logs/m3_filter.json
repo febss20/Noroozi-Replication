@@ -1,0 +1,16 @@
+{
+  "main_configuration": {
+    "encoding": "numeric",
+    "CFS": "BestFirst",
+    "ranker": "threshold 0"
+  },
+  "setups": {
+    "CFS BestFirst": "weka.attributeSelection.CfsSubsetEval -P 1 -E 1 | weka.attributeSelection.BestFirst -D 1 -N 5",
+    "CFS GreedyStepwise": "weka.attributeSelection.CfsSubsetEval -P 1 -E 1 | weka.attributeSelection.GreedyStepwise -T -1.7976931348623157E308 -N -1 -num-slots 1",
+    "InfoGain": "weka.attributeSelection.InfoGainAttributeEval | evaluateAttribute per fitur",
+    "GainRatio": "weka.attributeSelection.GainRatioAttributeEval | evaluateAttribute per fitur",
+    "Relief": "weka.attributeSelection.ReliefFAttributeEval -M -1 -D 1 -K 10 | evaluateAttribute per fitur",
+    "SymmetricalUncertainty": "weka.attributeSelection.SymmetricalUncertAttributeEval | evaluateAttribute per fitur",
+    "Correlation (eksploratif)": "weka.attributeSelection.CorrelationAttributeEval | evaluateAttribute per fitur"
+  }
+}

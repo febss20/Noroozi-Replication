@@ -1,0 +1,3 @@
+jalur,kombinasi,rata_rata_maksimum_per_seed,rentang_maksimum_per_seed,kombinasi_terbaik_rata_rata,nilai_kombinasi_terbaik_rata_rata,rata_rata_semua_kombinasi
+paper,112,85.39,84.85 sampai 86.20,NaiveBayes+NN,85.39,81.23
+replikasi,112,85.32,84.85 sampai 85.86,NaiveBayes+NB,85.15,82.31

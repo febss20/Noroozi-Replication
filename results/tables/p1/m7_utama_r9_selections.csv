@@ -1,0 +1,161 @@
+repeat,fold,method,n_features,features
+9,0,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,0,CFS,8,cp restecg thalach exang oldpeak slope ca thal
+9,0,InfoGain,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,0,GainRatio,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,0,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,0,SymmetricalUncertainty,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,0,Forward,7,cp fbs restecg exang oldpeak ca thal
+9,0,Backward,10,age sex cp trestbps chol fbs thalach slope ca thal
+9,0,NB,10,sex cp fbs restecg thalach exang oldpeak slope ca thal
+9,0,DecisionTree,5,cp chol thalach ca thal
+9,0,KNN,6,sex fbs exang oldpeak ca thal
+9,0,SVM,2,age thal
+9,0,LogisticRegression,7,cp fbs restecg exang oldpeak ca thal
+9,0,GA,8,sex cp fbs restecg thalach exang ca thal
+9,0,PSO,9,sex cp trestbps fbs thalach exang slope ca thal
+9,0,ABC,10,age sex cp chol thalach exang oldpeak slope ca thal
+9,1,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,1,CFS,7,cp restecg thalach exang oldpeak ca thal
+9,1,InfoGain,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,1,GainRatio,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,1,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,1,SymmetricalUncertainty,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,1,Forward,4,cp exang ca thal
+9,1,Backward,11,age sex cp trestbps chol fbs thalach oldpeak slope ca thal
+9,1,NB,7,sex cp thalach exang oldpeak ca thal
+9,1,DecisionTree,5,cp fbs thalach slope thal
+9,1,KNN,6,sex fbs exang oldpeak ca thal
+9,1,SVM,5,age cp exang ca thal
+9,1,LogisticRegression,4,cp exang ca thal
+9,1,GA,5,age cp exang ca thal
+9,1,PSO,10,sex cp trestbps chol fbs restecg thalach exang ca thal
+9,1,ABC,9,sex cp trestbps fbs restecg thalach exang ca thal
+9,2,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,2,CFS,6,cp thalach exang oldpeak ca thal
+9,2,InfoGain,9,age sex cp thalach exang oldpeak slope ca thal
+9,2,GainRatio,9,age sex cp thalach exang oldpeak slope ca thal
+9,2,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,2,SymmetricalUncertainty,9,age sex cp thalach exang oldpeak slope ca thal
+9,2,Forward,8,sex cp restecg thalach exang oldpeak ca thal
+9,2,Backward,8,cp chol restecg thalach exang oldpeak ca thal
+9,2,NB,10,sex cp trestbps restecg thalach exang oldpeak slope ca thal
+9,2,DecisionTree,3,cp ca thal
+9,2,KNN,4,exang slope ca thal
+9,2,SVM,5,fbs exang slope ca thal
+9,2,LogisticRegression,8,cp chol restecg thalach exang oldpeak ca thal
+9,2,GA,8,sex cp trestbps fbs exang slope ca thal
+9,2,PSO,8,sex cp trestbps fbs exang slope ca thal
+9,2,ABC,6,sex cp restecg exang ca thal
+9,3,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,3,CFS,8,age cp thalach exang oldpeak slope ca thal
+9,3,InfoGain,9,age sex cp thalach exang oldpeak slope ca thal
+9,3,GainRatio,9,age sex cp thalach exang oldpeak slope ca thal
+9,3,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,3,SymmetricalUncertainty,9,age sex cp thalach exang oldpeak slope ca thal
+9,3,Forward,4,cp exang ca thal
+9,3,Backward,11,sex cp trestbps chol fbs restecg thalach exang slope ca thal
+9,3,NB,11,sex cp trestbps chol restecg thalach exang oldpeak slope ca thal
+9,3,DecisionTree,6,cp fbs thalach exang ca thal
+9,3,KNN,3,exang ca thal
+9,3,SVM,2,age thal
+9,3,LogisticRegression,4,cp exang ca thal
+9,3,GA,7,cp restecg thalach exang oldpeak ca thal
+9,3,PSO,8,sex cp trestbps fbs exang oldpeak ca thal
+9,3,ABC,8,age cp chol exang oldpeak slope ca thal
+9,4,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,4,CFS,6,cp thalach exang oldpeak ca thal
+9,4,InfoGain,9,age sex cp thalach exang oldpeak slope ca thal
+9,4,GainRatio,9,age sex cp thalach exang oldpeak slope ca thal
+9,4,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,4,SymmetricalUncertainty,9,age sex cp thalach exang oldpeak slope ca thal
+9,4,Forward,4,cp exang ca thal
+9,4,Backward,11,age sex cp trestbps fbs restecg thalach oldpeak slope ca thal
+9,4,NB,8,sex cp restecg thalach exang slope ca thal
+9,4,DecisionTree,5,cp trestbps thalach ca thal
+9,4,KNN,4,cp fbs ca thal
+9,4,SVM,6,cp restecg thalach exang ca thal
+9,4,LogisticRegression,4,cp exang ca thal
+9,4,GA,7,cp restecg thalach exang oldpeak ca thal
+9,4,PSO,7,cp fbs thalach exang slope ca thal
+9,4,ABC,8,age cp fbs thalach exang slope ca thal
+9,5,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,5,CFS,7,age cp thalach exang oldpeak ca thal
+9,5,InfoGain,9,age sex cp thalach exang oldpeak slope ca thal
+9,5,GainRatio,9,age sex cp thalach exang oldpeak slope ca thal
+9,5,Relief,12,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+9,5,SymmetricalUncertainty,9,age sex cp thalach exang oldpeak slope ca thal
+9,5,Forward,4,cp exang ca thal
+9,5,Backward,10,sex cp trestbps fbs restecg thalach oldpeak slope ca thal
+9,5,NB,7,cp trestbps thalach exang slope ca thal
+9,5,DecisionTree,4,sex cp ca thal
+9,5,KNN,3,exang ca thal
+9,5,SVM,4,sex cp ca thal
+9,5,LogisticRegression,4,cp exang ca thal
+9,5,GA,8,sex cp trestbps chol thalach exang slope ca
+9,5,PSO,9,age sex cp trestbps fbs restecg exang ca thal
+9,5,ABC,8,sex cp trestbps chol thalach exang slope ca
+9,6,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,6,CFS,7,cp thalach exang oldpeak slope ca thal
+9,6,InfoGain,9,age sex cp thalach exang oldpeak slope ca thal
+9,6,GainRatio,9,age sex cp thalach exang oldpeak slope ca thal
+9,6,Relief,12,age sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+9,6,SymmetricalUncertainty,9,age sex cp thalach exang oldpeak slope ca thal
+9,6,Forward,4,cp exang ca thal
+9,6,Backward,8,sex cp trestbps fbs thalach oldpeak ca thal
+9,6,NB,11,sex cp trestbps fbs restecg thalach exang oldpeak slope ca thal
+9,6,DecisionTree,8,cp trestbps fbs restecg exang slope ca thal
+9,6,KNN,5,cp fbs slope ca thal
+9,6,SVM,6,age cp chol exang ca thal
+9,6,LogisticRegression,9,age sex cp thalach exang oldpeak slope ca thal
+9,6,GA,10,age cp trestbps chol restecg thalach exang slope ca thal
+9,6,PSO,9,sex cp fbs thalach exang oldpeak slope ca thal
+9,6,ABC,8,age cp restecg thalach exang slope ca thal
+9,7,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,7,CFS,7,cp restecg thalach exang oldpeak ca thal
+9,7,InfoGain,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,7,GainRatio,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,7,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,7,SymmetricalUncertainty,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,7,Forward,4,cp exang ca thal
+9,7,Backward,11,age sex cp trestbps fbs restecg thalach exang oldpeak ca thal
+9,7,NB,10,sex cp trestbps restecg thalach exang oldpeak slope ca thal
+9,7,DecisionTree,3,cp ca thal
+9,7,KNN,3,exang ca thal
+9,7,SVM,4,sex cp ca thal
+9,7,LogisticRegression,4,cp exang ca thal
+9,7,GA,10,sex cp trestbps fbs thalach exang oldpeak slope ca thal
+9,7,PSO,8,sex cp trestbps fbs thalach exang ca thal
+9,7,ABC,8,sex cp trestbps chol restecg thalach ca thal
+9,8,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,8,CFS,7,cp restecg thalach exang oldpeak ca thal
+9,8,InfoGain,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,8,GainRatio,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,8,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,8,SymmetricalUncertainty,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,8,Forward,4,cp thalach ca thal
+9,8,Backward,10,age sex cp trestbps chol fbs thalach oldpeak ca thal
+9,8,NB,8,sex cp restecg thalach exang slope ca thal
+9,8,DecisionTree,7,age sex cp trestbps chol oldpeak ca
+9,8,KNN,5,cp restecg exang ca thal
+9,8,SVM,12,age sex cp trestbps chol fbs restecg thalach exang oldpeak ca thal
+9,8,LogisticRegression,11,age sex cp trestbps chol fbs thalach oldpeak slope ca thal
+9,8,GA,7,cp restecg thalach exang oldpeak ca thal
+9,8,PSO,8,cp trestbps fbs restecg exang slope ca thal
+9,8,ABC,10,sex cp trestbps chol restecg thalach exang oldpeak ca thal
+9,9,Tanpa FS,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,9,CFS,6,cp restecg exang oldpeak ca thal
+9,9,InfoGain,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,9,GainRatio,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,9,Relief,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal
+9,9,SymmetricalUncertainty,10,age sex cp restecg thalach exang oldpeak slope ca thal
+9,9,Forward,4,cp exang ca thal
+9,9,Backward,10,sex cp trestbps chol fbs restecg thalach slope ca thal
+9,9,NB,10,sex cp trestbps fbs thalach exang oldpeak slope ca thal
+9,9,DecisionTree,3,cp ca thal
+9,9,KNN,3,exang ca thal
+9,9,SVM,9,age cp trestbps chol restecg exang oldpeak ca thal
+9,9,LogisticRegression,4,cp exang ca thal
+9,9,GA,8,age sex cp restecg exang oldpeak ca thal
+9,9,PSO,7,cp trestbps fbs exang slope ca thal
+9,9,ABC,9,sex cp trestbps restecg thalach exang slope ca thal

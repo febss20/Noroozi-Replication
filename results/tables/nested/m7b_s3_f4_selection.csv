@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+3,4,NB,NaiveBayes,84.64419475655431,1,9,sex cp trestbps restecg thalach exang oldpeak ca thal

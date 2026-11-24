@@ -1,0 +1,43 @@
+
+data:
+  url_file: https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data
+  url_zip: https://archive.ics.uci.edu/static/public/45/heart+disease.zip
+  zip_member: processed.cleveland.data
+  # Mirror GitHub: pembanding checksum, dan cadangan bila UCI tidak dapat diakses
+  mirror: https://raw.githubusercontent.com/lanpa/tensorboardX/master/examples/processed.cleveland.data
+  expected:            # FAKTA dari paper, [P] hal. 5, 6, 8
+    rows_raw: 303
+    rows_with_missing: 6
+    rows_clean: 297
+    healthy: 160
+    sick: 137
+  target_rule: num_gt_0   # A1 ASUMSI: num > 0 = sakit
+
+encoding: numeric         # A2 ASUMSI. Varian sensitivitas: nominal
+nominal_attributes: [sex, cp, fbs, restecg, exang, slope, thal]
+
+cv:
+  folds: 10               # FAKTA [P] hal. 7
+  seed: 1                 # A11 ASUMSI (default Weka)
+  sensitivity_seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  repeats_p1: 10          # A12 ASUMSI
+
+filter:
+  cfs_search: BestFirst   # A3 ASUMSI
+  ranker_threshold: 0.0   # A4 ASUMSI (IG positif adalah FAKTA [P] hal. 6)
+
+wrapper:
+  search: BestFirst       # A3 ASUMSI
+  inner_folds: 5          # A6 ASUMSI (default WrapperSubsetEval)
+  knn_k: 1                # A6 ASUMSI
+  forward_backward_base: Logistic   # A5 ASUMSI
+
+evolutionary:
+  fitness_metric: accuracy          # A7 ASUMSI (Tabel 4). Varian: precision (teks hal. 6)
+  population: 20                    # A8 ASUMSI
+  iterations: 50                    # A8 ASUMSI
+  binary_threshold: 0.5             # A8 ASUMSI
+  seeds: [1, 2, 3, 4, 5]            # A8 ASUMSI
+
+classifiers: weka_defaults          # A9 ASUMSI
+positive_class: sakit               # A10 ASUMSI

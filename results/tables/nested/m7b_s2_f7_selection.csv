@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+2,7,Backward,BayesNet,85.07462686567165,1,10,age sex cp trestbps chol fbs thalach slope ca thal

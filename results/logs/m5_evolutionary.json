@@ -1,0 +1,83 @@
+{
+  "niapy_parameters": {
+    "GA, populasi 20": {
+      "population_size": 20,
+      "initialization_function": "<function default_individual_init at 0x7f976c9dcea0>",
+      "individual_type": "<class 'niapy.algorithms.algorithm.Individual'>",
+      "tournament_size": 5,
+      "mutation_rate": 0.25,
+      "crossover_rate": 0.25,
+      "selection": "<function tournament_selection at 0x7f976c819b20>",
+      "crossover": "<function uniform_crossover at 0x7f976c819da0>",
+      "mutation": "<function uniform_mutation at 0x7f976c819ee0>"
+    },
+    "PSO, populasi 20": {
+      "population_size": 20,
+      "initialization_function": "<function default_numpy_init at 0x7f976c9dce00>",
+      "individual_type": "None",
+      "c1": 2.0,
+      "c2": 2.0,
+      "repair": "<function reflect at 0x7f976c996980>"
+    },
+    "ABC, populasi 20": {
+      "population_size": 20,
+      "initialization_function": "<function default_individual_init at 0x7f976c9dcea0>",
+      "individual_type": "<class 'niapy.algorithms.basic.abc.SolutionABC'>",
+      "limit": 100
+    },
+    "GA, populasi 40": {
+      "population_size": 40,
+      "initialization_function": "<function default_individual_init at 0x7f976c9dcea0>",
+      "individual_type": "<class 'niapy.algorithms.algorithm.Individual'>",
+      "tournament_size": 5,
+      "mutation_rate": 0.25,
+      "crossover_rate": 0.25,
+      "selection": "<function tournament_selection at 0x7f976c819b20>",
+      "crossover": "<function uniform_crossover at 0x7f976c819da0>",
+      "mutation": "<function uniform_mutation at 0x7f976c819ee0>"
+    },
+    "PSO, populasi 40": {
+      "population_size": 40,
+      "initialization_function": "<function default_numpy_init at 0x7f976c9dce00>",
+      "individual_type": "None",
+      "c1": 2.0,
+      "c2": 2.0,
+      "repair": "<function reflect at 0x7f976c996980>"
+    },
+    "ABC, populasi 40": {
+      "population_size": 40,
+      "initialization_function": "<function default_individual_init at 0x7f976c9dcea0>",
+      "individual_type": "<class 'niapy.algorithms.basic.abc.SolutionABC'>",
+      "limit": 100
+    }
+  },
+  "binary_threshold": 0.5,
+  "configs": [
+    [
+      "accuracy",
+      20,
+      50
+    ],
+    [
+      "precision",
+      20,
+      50
+    ],
+    [
+      "accuracy",
+      20,
+      100
+    ],
+    [
+      "accuracy",
+      40,
+      50
+    ],
+    [
+      "accuracy",
+      40,
+      100
+    ]
+  ],
+  "fitness_table_rows": 8191
+}

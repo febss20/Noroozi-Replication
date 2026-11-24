@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+1,0,Tanpa FS,LogitBoost,84.26966292134831,1,13,age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal

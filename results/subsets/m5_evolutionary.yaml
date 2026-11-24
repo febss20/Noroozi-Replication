@@ -1,0 +1,27 @@
+# Subset utama M5: fitness akurasi, populasi 20, iterasi 50, seed 1
+GA:
+- age
+- sex
+- cp
+- chol
+- fbs
+- exang
+- ca
+- thal
+PSO:
+- cp
+- trestbps
+- restecg
+- thalach
+- exang
+- ca
+- thal
+ABC:
+- age
+- cp
+- trestbps
+- restecg
+- thalach
+- exang
+- ca
+- thal

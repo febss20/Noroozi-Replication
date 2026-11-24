@@ -1,0 +1,56 @@
+# Subset konfigurasi utama M4: numerik, BestFirst, inner fold 5, KNN k = 1,
+# forward/backward = WrapperSubsetEval(Logistic) + GreedyStepwise
+Forward:
+- cp
+- exang
+- ca
+- thal
+Backward:
+- age
+- sex
+- cp
+- chol
+- fbs
+- thalach
+- exang
+- slope
+- ca
+- thal
+NB:
+- sex
+- cp
+- thalach
+- exang
+- oldpeak
+- slope
+- ca
+- thal
+DecisionTree:
+- sex
+- cp
+- trestbps
+- ca
+- thal
+KNN:
+- cp
+- ca
+- thal
+NN:
+- sex
+- cp
+- thalach
+- ca
+- thal
+SVM:
+- age
+- sex
+- cp
+- chol
+- exang
+- ca
+- thal
+LogisticRegression:
+- cp
+- exang
+- ca
+- thal

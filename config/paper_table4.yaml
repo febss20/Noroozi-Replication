@@ -1,0 +1,32 @@
+# FAKTA: fitur terpilih per metode feature selection menurut Tabel 4 paper ([P] hal. 8).
+#
+# Cara ekstraksi: koordinat kata dari `pdftotext -bbox -f 8 -l 8` pada
+# Analyzing the impact of feature selection methods on machine learning.pdf.
+# Setiap tanda bintang dipetakan ke kolom header dengan xMin terdekat. Jarak maksimum
+# bintang ke kolomnya 0,1 pt, dan jumlah bintang per baris sama dengan kolom
+# "No selected features". Untuk CFS, IG, SU, forward, backward, PSO, dan ABC,
+# hasilnya identik dengan Tabel 5 paper ([P] hal. 9).
+#
+# Nama atribut memakai penamaan UCI (huruf kecil). Header paper "FBS" = fbs.
+
+filter:
+  CFS: [age, sex, cp, restecg, thalach, exang, oldpeak, slope, ca, thal]
+  InfoGain: [age, sex, cp, restecg, thalach, exang, oldpeak, slope, ca, thal]
+  GainRatio: [age, sex, cp, fbs, restecg, thalach, exang, oldpeak, slope, ca, thal]
+  Relief: [age, sex, cp, trestbps, fbs, restecg, thalach, exang, oldpeak, slope, ca, thal]
+  SymmetricalUncertainty: [age, sex, cp, restecg, thalach, exang, oldpeak, slope, ca, thal]
+
+wrapper:
+  Forward: [cp, exang, oldpeak, ca, thal]
+  Backward: [cp, oldpeak, ca, thal]
+  SVM: [age, sex, cp, chol, fbs, exang, oldpeak, slope, ca]
+  NB: [sex, cp, thalach, exang, oldpeak, ca]
+  LogisticRegression: [age, sex, cp, chol, restecg, oldpeak, slope, ca, thal]
+  NN: [sex, cp, trestbps, fbs, restecg, thalach, exang, oldpeak, slope, ca, thal]
+  KNN: [sex, cp, fbs, restecg, oldpeak, ca, thal]
+  DecisionTree: [sex, cp, fbs, restecg, oldpeak, ca, thal]
+
+evolutionary:
+  GA: [age, sex, cp, trestbps, chol, thalach, slope, ca, thal]
+  PSO: [cp, restecg, thalach, exang, oldpeak, ca, thal]
+  ABC: [age, chol, fbs, restecg, thalach, slope, ca]

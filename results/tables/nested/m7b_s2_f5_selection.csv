@@ -1,0 +1,2 @@
+seed,outer_fold,method,classifier,inner_accuracy,n_seri,n_fitur,fitur
+2,5,Backward,LogitBoost,84.64419475655431,1,11,age cp trestbps chol fbs thalach exang oldpeak slope ca thal
